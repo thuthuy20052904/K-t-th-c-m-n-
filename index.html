@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Discovery App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>🎬 Movie Discovery</h1>
+  <button id="themeToggle">🌙</button>
+</header>
+
+<div class="container">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <input type="text" id="searchInput" placeholder="Tìm phim...">
+
+    <h3>Thể loại</h3>
+    <div id="genreList"></div>
+
+    <!-- LINK BÀI TẬP 30 -->
+    <a href="baitap30.html" target="_blank">
+      👉 Xem Bài tập 30
+    </a>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main id="movieList" class="movie-list"></main>
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <span id="closeModal">&times;</span>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
